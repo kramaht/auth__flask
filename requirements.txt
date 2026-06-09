@@ -1,0 +1,7 @@
+Flask
+Flask-Login
+Flask-Migrate
+Flask-Bcrypt
+Flask-SQLAlchemy
+flask-wtf
+email-validator

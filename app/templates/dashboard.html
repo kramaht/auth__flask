@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card shadow mt-4">
+            <div class="card-body p-4">
+                <h3 class="card-title">Dashboard</h3>
+                <hr>
+                <p class="lead">Bienvenido, <strong>{{ user.username }}</strong> 👋</p>
+                <p>Correo registrado: <strong>{{ user.email }}</strong></p>
+                <p>Cuenta creada el: <strong>{{ user.created_at.strftime('%d/%m/%Y') }}</strong></p>
+                <hr>
+                <p class="text-muted">Estás autenticado correctamente con <strong>Flask-Login</strong>.</p>
+                <a href="{{ url_for('auth.logout') }}" class="btn btn-dark">Cerrar Sesión</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
